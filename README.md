@@ -1,6 +1,6 @@
 # COEFAM — Smart Manufacturing Labs
 
-Runnable Jupyter labs for the IntelleX Fabrica Smart Manufacturing certificate program.
+Runnable Jupyter labs for COEFAM's Smart Manufacturing training programme.
 Everything runs free in **Google Colab** — no local install.
 
 ## Start here → the Lab Hub
@@ -8,9 +8,9 @@ Everything runs free in **Google Colab** — no local install.
 Open **`index.ipynb`** in Colab. It renders an organized catalog of every lab with an
 **Open in Colab** button per lab, grouped by certificate. Share the Hub's Colab link with students.
 
-> First time: open `index.ipynb`, set `GH_USER` / `GH_REPO` in the first code cell, run both cells.
+The Lab Hub is configured for the COEFAM GitHub repository. Students need access to the repository before opening the notebooks in Colab.
 
-[![Open the Lab Hub in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IF-JL/COEFAM-Labs/blob/main/index.ipynb)
+[![Open the Lab Hub in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/coefam/COEFAM-Labs/blob/main/index.ipynb)
 
 ## Structure
 
@@ -55,6 +55,6 @@ Their copy is theirs; the repo version stays clean.
 
 ## Publishing (one time)
 
-1. Create a **public** GitHub repo named `COEFAM-Labs` under the `IF-JL` account.
+1. The canonical repository is `coefam/COEFAM-Labs`. Keep it private until COEFAM confirms the student distribution and access arrangements.
 2. Push this folder (`git push`), or drag-and-drop upload its contents.
-3. `GH_USER`/`GH_REPO` are already set in `index.ipynb` — nothing else to change.
+3. The Lab Hub points to the COEFAM repository (`coefam/COEFAM-Labs`).
