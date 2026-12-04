@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173447">
+  <meta name="description" content="COEFAM Smart Manufacturing student learning hub. Open practical labs in Google Colab and explore the browser-based production line simulator.">
+  <title>COEFAM | Smart Manufacturing Learning Hub</title>
+  <style>
+    :root{--blue:#3190b5;--blue-dark:#277894;--green:#98c76d;--ink:#173447;--muted:#5e7180;--paper:#f4f7f8;--white:#fff;--line:#dce5e9}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}
+    .top{background:linear-gradient(125deg,#173447,#277894);color:#fff;padding:42px 22px 48px}
+    .wrap{max-width:1040px;margin:0 auto}
+    .brand{font-weight:800;letter-spacing:.09em;font-size:14px;color:#d7edf5}
+    h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:18px 0 12px}
+    .intro{max-width:680px;color:#e1edf2;font-size:17px;margin:0}
+    main{max-width:1040px;margin:-22px auto 0;padding:0 22px 48px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 8px 24px rgba(23,52,71,.06)}
+    .tag{display:inline-block;color:var(--blue-dark);background:#e8f4f8;border-radius:99px;padding:4px 10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+    h2{font-size:22px;line-height:1.25;margin:14px 0 8px}
+    .card p{color:var(--muted);margin:0 0 20px}
+    .btn{display:inline-block;background:var(--blue-dark);color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:11px 16px}
+    .btn:hover{background:#1d6079}
+    .secondary{background:#edf5e7;color:#294a1b}
+    .secondary:hover{background:#deedcf}
+    .steps{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+    .steps h2{margin-top:0}
+    .steps ol{padding-left:22px;margin-bottom:0;color:var(--muted)}
+    footer{max-width:1040px;margin:0 auto;padding:0 22px 32px;color:var(--muted);font-size:13px}
+    a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">COEFAM · SMART MANUFACTURING</div>
+      <h1>Learning Hub</h1>
+      <p class="intro">Your starting point for COEFAM practical labs. Open the guided notebooks in Google Colab or explore the interactive production-line simulator in your browser.</p>
+    </div>
+  </header>
+  <main>
+    <section class="grid" aria-label="Learning resources">
+      <article class="card">
+        <span class="tag">Guided practical labs</span>
+        <h2>Student Lab Hub</h2>
+        <p>Browse the available course notebooks by certificate. Open a lab in Google Colab and save your own copy to Google Drive before working through it.</p>
+        <a class="btn" href="https://colab.research.google.com/github/coefam/COEFAM-Labs/blob/main/index.ipynb" target="_blank" rel="noopener">Open Student Lab Hub ↗</a>
+      </article>
+      <article class="card">
+        <span class="tag">Interactive browser tool</span>
+        <h2>Production Line Simulator</h2>
+        <p>Explore the visual production-line model, adjust equipment wear, and observe process performance, quality and operational metrics.</p>
+        <a class="btn secondary" href="simulators/line_visualizer.html" target="_blank" rel="noopener">Launch Simulator ↗</a>
+      </article>
+    </section>
+    <section class="steps">
+      <h2>Getting started with a lab</h2>
+      <ol>
+        <li>Open the Student Lab Hub.</li>
+        <li>Choose an available practical notebook and select <strong>Open in Colab</strong>.</li>
+        <li>In Google Colab, select <strong>File → Save a copy in Drive</strong>.</li>
+        <li>Run the notebook cells in your own copy and follow the instructions.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>COEFAM · Smart Manufacturing Training</footer>
+</body>
+</html>
