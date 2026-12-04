@@ -3,12 +3,12 @@
 Runnable Jupyter labs for COEFAM's Smart Manufacturing training programme.
 Everything runs free in **Google Colab** — no local install.
 
-## Start here → the Lab Hub
+## Student access\n\nOnce GitHub Pages is enabled, the central student landing page will be:\n\n`https://coefam.github.io/COEFAM-Labs/`\n\nIt links to the Google Colab Lab Hub and the browser-based production-line simulator.\n\n## Start here → the Lab Hub
 
 Open **`index.ipynb`** in Colab. It renders an organized catalog of every lab with an
 **Open in Colab** button per lab, grouped by certificate. Share the Hub's Colab link with students.
 
-The Lab Hub is configured for the COEFAM GitHub repository. Students need access to the repository before opening the notebooks in Colab.
+The Lab Hub is configured for the COEFAM GitHub repository. For public student access, the repository must be public; students can then open the notebooks without being invited as GitHub collaborators.
 
 [![Open the Lab Hub in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/coefam/COEFAM-Labs/blob/main/index.ipynb)
 
