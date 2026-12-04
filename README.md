@@ -1,60 +1,55 @@
 # COEFAM — Smart Manufacturing Labs
 
-Runnable Jupyter labs for the IntelleX Fabrica Smart Manufacturing certificate program.
-Everything runs free in **Google Colab** — no local install.
+Runnable Jupyter labs for COEFAM's Smart Manufacturing training programme.
+The student notebooks are designed to run in **Google Colab** without a local installation.
 
-## Start here → the Lab Hub
+## Student access
 
-Open **`index.ipynb`** in Colab. It renders an organized catalog of every lab with an
-**Open in Colab** button per lab, grouped by certificate. Share the Hub's Colab link with students.
+Once GitHub Pages is enabled, the central student landing page will be:
 
-> First time: open `index.ipynb`, set `GH_USER` / `GH_REPO` in the first code cell, run both cells.
+`https://coefam.github.io/COEFAM-Labs/`
 
-[![Open the Lab Hub in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IF-JL/COEFAM-Labs/blob/main/index.ipynb)
+It links to the Google Colab Lab Hub and the browser-based production-line simulator.
 
-## Structure
+## Start here — the Lab Hub
+
+Open **`index.ipynb`** in Google Colab. It renders a catalogue of available labs with an **Open in Colab** link for each notebook.
+
+[![Open the Lab Hub in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/coefam/COEFAM-Labs/blob/main/index.ipynb)
+
+The Lab Hub is configured for the COEFAM repository. Students should open a notebook and use **File → Save a copy in Drive** before working, so their work is saved in their own Google Drive.
+
+## Repository structure
 
 ```
 COEFAM-Labs/
-├─ index.ipynb                 # ← the Lab Hub (table of contents)
-├─ _template/lab_template.ipynb# copy this to start a new lab
-├─ labs/                       # Colab notebooks — student-facing, run in the browser
-│  ├─ cert01_intro_iiot/
-│  ├─ cert02_integrated_systems/
-│  ├─ cert03_auto_id/          # i3x_api_intro.ipynb lives here
-│  ├─ cert04_data_analytics/   # + VISION_MODULE.md (theory map for the vision labs)
-│  └─ cert05_smart_factory/
-└─ simulators/                 # ← classroom infrastructure, NOT Colab labs
+├─ index.html                    # COEFAM student landing page (GitHub Pages)
+├─ index.ipynb                   # Lab Hub / catalogue
+├─ _template/lab_template.ipynb  # template for new labs
+├─ labs/                         # student-facing Colab notebooks and datasets
+└─ simulators/                   # simulator tools and instructor materials
 ```
 
-### `labs/` vs `simulators/`
+## Labs and simulators
 
-Two different things, deliberately kept apart:
+- **`labs/`** contains student-facing Jupyter notebooks designed to run in Google Colab.
+- **`simulators/`** contains a browser-based production-line visualizer and Python-based MQTT / OPC UA simulator components. The browser visualizer is a static HTML file and can be hosted by GitHub Pages.
+- The Python MQTT / OPC UA components are instructor-run services. They require a running broker or OPC UA server and a network accessible to the class; GitHub Pages does not run these Python services.
 
-- **`labs/`** — self-contained Jupyter notebooks. A student opens one in Colab and it runs.
-  These are what the Lab Hub lists.
-- **`simulators/`** — a Python production-line simulator that publishes over **MQTT** and serves
-  **OPC UA** (flat-tag and typed-profile variants), plus an absorb client and the teaching
-  materials around it. This is **run locally by the instructor**, not in Colab — it needs a
-  broker/server and a network the class can reach. It is not in the Hub catalog on purpose.
-  Start with `simulators/INSTRUCTOR_GUIDE.md`.
-
-  With the SMLS lab manual withdrawn from the program, this is the **only hands-on stack
-  the course owns outright** — pure Python, no vendor tooling, runs anywhere.
+For the Python simulator setup, start with `simulators/INSTRUCTOR_GUIDE.md`.
 
 ## Add a lab
 
-1. Copy `_template/lab_template.ipynb` into the right `labs/<cert>/` folder and build it.
-2. Add one row to the `CATALOG` list in `index.ipynb`.
-3. Commit & push. The Hub picks it up automatically.
+1. Put the notebook in the appropriate folder under `labs/`.
+2. Add its details and repository path to the `CATALOG` list in `index.ipynb`.
+3. Commit and push the changes. The Lab Hub will include the new entry when it is rerun.
 
-## How students run a lab
+## Publishing the student hub
 
-Click **Open in Colab** on the Hub → **File → Save a copy in Drive** → run the cells.
-Their copy is theirs; the repo version stays clean.
+1. Confirm that the repository contents are approved for public student distribution.
+2. Change the repository visibility to public.
+3. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+4. After GitHub Pages finishes deploying, test `https://coefam.github.io/COEFAM-Labs/` in a signed-out browser.
+5. Share that landing-page link with students.
 
-## Publishing (one time)
-
-1. Create a **public** GitHub repo named `COEFAM-Labs` under the `IF-JL` account.
-2. Push this folder (`git push`), or drag-and-drop upload its contents.
-3. `GH_USER`/`GH_REPO` are already set in `index.ipynb` — nothing else to change.
+The Colab Lab Hub opens notebooks from `coefam/COEFAM-Labs` on the `main` branch.
